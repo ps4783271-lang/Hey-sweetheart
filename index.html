@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hey Beautiful ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="floating-hearts"></div>
+
+<!-- SCREEN 1 -->
+<div class="screen active" id="screen1">
+  <div class="avatar">
+    <img src="https://i.pinimg.com/originals/b0/9a/06/b09a0682c2cd4d291bf195d52870affd.gif">
+  </div>
+  <h1>Hey Sweetheart💓</h1>
+  <p>Do you even know how cute you are?</p>
+  <button onclick="nextScreen(2)">Open My Heart ❤️</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div class="screen" id="screen2">
+  <div class="box">
+    <h2>Measuring your cuteness...</h2>
+    <h1 id="percent">0%</h1>
+
+    <div class="progress">
+      <div class="fill" id="fill"></div>
+    </div>
+
+    <p class="warning">⚠️ WARNING: TOO CUTE TO HANDLE</p>
+    <button onclick="nextScreen(3)">Continue →</button>
+  </div>
+</div>
+
+<!-- SCREEN 3 -->
+<div class="screen" id="screen3">
+ 
+<div class="container">
+  <div class="heart-title">💗</div>
+  <h2>Just for you</h2>
+
+  <div class="box" onclick="reveal(this)">
+    <span class="hidden">You look adorable</span>
+    <span class="cover">💖 Tap to reveal</span>
+  </div>
+
+  <div class="box" onclick="reveal(this)">
+    <span class="hidden">You are my lucky charm </span>
+    <span class="cover">💖 Tap to reveal</span>
+  </div>
+
+  <div class="box" onclick="reveal(this)">
+    <span class="hidden">You make things feel lighter</span>
+    <span class="cover">💖 Tap to reveal</span>
+  </div>
+
+  <div class="box" onclick="reveal(this)">
+    <span class="hidden">You are naturally charming</span>
+    <span class="cover">💖 Tap to reveal</span>
+  </div>
+
+  <div class="box" onclick="reveal(this)">
+    <span class="hidden">You make everything feel special</span>
+    <span class="cover">💖 Tap to reveal</span>
+  </div>
+</div>
+
+  <button onclick="nextScreen(4)">See more →</button>
+</div>
+
+<!-- SCREEN 4 -->
+<div class="screen" id="screen4">
+  <div class="container">
+  <h2>A little note for you</h2>
+
+  <div class="card" onclick="openNote()">
+    <div class="front" id="front">
+      <div class="heart">💖</div>
+      <p>Tap to open</p>
+    </div>
+
+    <div class="inside" id="inside">
+      <p>
+        I just wanted to tell you something...<br><br>
+        You are my motivation. You really are special in a way that's hard to explain.💕
+        There's a softness in the way you talk,a sweetness in the way you smile, and something genuine about you that feels good to be around.✨<br>
+        And you make everything brighter 🌸.You don't try to be anything extra, you're just you, and that's what makes you so lovely.
+      </p>
+    </div>
+  </div>
+</div>
+  <button onclick="nextScreen(5)"> One more thing ❤️</button>
+</div>
+<!-- SCREEN 5 -->
+<div class="screen" id="screen5">
+    <div class="container">
+  <h1>(❁´◡`❁)</h1>
+
+  <div class="note-card">
+    <div class="heart">💗</div>
+
+    <p>
+       Why?? always me Because <br>"I fell in love with your soul, before 
+    <br>I could even touch your skin"❤️ <br><br>
+   💕💕 I know I'm not good at expressing feelings. But It's simple. I will love you.I will love today, tomorrow, and everyday until the heavens and the earth no longer exist. Whatever you're here by my side, sharing our lives together or watching over me from above, I will love you. You're my everything And as long as my heart continues to beat, it will beat for you.❤️❤️
+  <br>❣️You are my forever and always.You are the only person who always motivates me and supports me whenever I feel alone and lose hope on myself you are the reason who never lets me give up on myself. I am so lucky to have you as a partner in my life.🌹❣️
+  </p>
+
+    <button onclick="nextPage()">I love you 🫀🫂</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
